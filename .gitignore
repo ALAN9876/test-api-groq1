@@ -1,0 +1,14 @@
+# Clé API Groq
+.env
+
+# Dépendances Node
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
